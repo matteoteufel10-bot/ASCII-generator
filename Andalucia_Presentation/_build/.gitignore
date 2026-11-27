@@ -1,0 +1,7 @@
+node_modules/
+out/
+html/
+test/
+img/
+__pycache__/
+content.json
