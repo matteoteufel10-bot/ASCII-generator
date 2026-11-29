@@ -1,0 +1,5 @@
+Hier optional Fotos ablegen (siehe README.md, Abschnitt "Optional: echte Fotos einbauen"):
+  fischer-turnschuhe.jpg
+  oezdemir.jpg
+  montagsdemo-leipzig.jpg
+Die Praesentation zeigt sie dann automatisch an.
