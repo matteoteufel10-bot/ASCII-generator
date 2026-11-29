@@ -33,3 +33,5 @@ ul.sw li::before { content: ''; position: absolute; left: 0; top: 1.3mm; width: 
 
 p.txt { margin: 0; text-align: left; hyphens: auto; }
 .regie { color: #8A6D00; font-style: italic; font-size: 7.8pt; }
+
+.fl { font-size: 6.6pt; font-weight: 800; color: #FFFFFF; background: #1E8A4F; border-radius: 1mm; padding: 0.1mm 1mm; vertical-align: 0.3mm; }
