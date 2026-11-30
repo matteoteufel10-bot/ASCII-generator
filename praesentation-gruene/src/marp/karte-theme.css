@@ -45,3 +45,6 @@ ul.pts ul { margin: 0.4mm 0 0.2mm; padding-left: 3.6mm; list-style: '– '; }
 ul.pts ul li { margin: 0 0 0.3mm; }
 ul.pts b { color: #0E3B2C; }
 .top.opt .titel { color: #8A6D00; }
+
+section.dense ul.pts { font-size: 9.5pt; line-height: 1.28; }
+section.dense ul.pts > li { margin-bottom: 0.5mm; }
