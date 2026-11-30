@@ -17,16 +17,24 @@ const mdRegie = (s) => s.replace(/\[([^\]]+)\]/g, '*[$1]*');
 const plain = (s) => s.replace(/\*\*/g, '');
 const label = (k) => { const n = [...new Set(k.folien.map((f) => f.nr))]; return n.length > 1 ? `${n[0]}–${n[n.length - 1]}` : `${n[0]}`; };
 
+// Zeitbudget: Zwischenzeiten (Ende jeder Karte) für den Hauptteil
+const sec = (t) => { const [m, s] = t.split(':').map(Number); return m * 60 + s; };
+const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+let acc = 0;
+for (const k of karten) if (!k.optional) { acc += sec(k.zeit); k.bis = fmt(acc); }
+const gesamt = fmt(acc);
+
 // ---------- 1) Markdown ----------
 let md = `# ${titelDoc}\n\nGemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Grüne.pptx“ (18 Folien)\n\n`;
-md += `> **Dauer:** ca. 8–9 Minuten (ohne die optionalen Karten).\n>\n`;
-md += `> **So benutzt ihr die Stichpunkte:** Nicht ablesen, sondern in eigenen Worten frei dazu erzählen. **Fett** = die Zahl oder das Schlagwort, das unbedingt fallen sollte. *[Kursives in eckigen Klammern]* = Regieanweisung.\n>\n`;
-md += `> **Optional:** Karte 9 (Skandale) nur verwenden, wenn ihr das Thema doch ansprechen wollt – die Kapitelfolie 10 fragt noch „was lief schief?“. Karte 14 hilft bei Rückfragen.\n\n`;
-md += `| Karte | Folie | Thema | Zeit |\n|---|---|---|---|\n`;
-for (const k of karten) md += `| ${k.nr} | ${label(k)} | ${k.titel}${k.optional ? ' *(optional)*' : ''} | ${k.zeit} |\n`;
-md += '\n';
+md += `> **Dauer: genau ${gesamt} Minuten** (Summe der Karten 1–12). Die Spalte „Zwischenzeit“ zeigt, wo ihr nach jeder Karte sein solltet – beim Üben die Stoppuhr mitlaufen lassen.\n>\n`;
+md += `> **So benutzt ihr die Stichpunkte:** Nicht ablesen, sondern in eigenen Worten frei dazu erzählen (ruhiges Tempo). **Fett** = Zahl oder Schlagwort, das unbedingt fallen sollte. *[Kursives in eckigen Klammern]* = Regieanweisung.\n>\n`;
+md += `> **✂ = kann weg**, wenn ihr beim Üben über der Zeitmarke liegt (zusammen ca. 25 Sekunden).\n>\n`;
+md += `> **Optional:** Karte 13 (Skandale) ist eine Tausch-Karte – wenn ihr sie benutzt, lasst dafür alle ✂-Punkte weg, dann bleibt es bei ${gesamt}. Karte 14 ist für Rückfragen nach dem Vortrag.\n\n`;
+md += `| Karte | Folie | Thema | Zeit | Zwischenzeit |\n|---|---|---|---|---|\n`;
+for (const k of karten) md += `| ${k.nr} | ${label(k)} | ${k.titel}${k.optional ? ' *(optional)*' : ''} | ${k.zeit} | ${k.bis ? `**${k.bis}**` : '–'} |\n`;
+md += `| | | **Gesamt** | **${gesamt}** | |\n\n`;
 for (const k of karten) {
-  md += `---\n\n## Karte ${k.nr}: ${k.titel}\n\n*Folie ${label(k)} · ca. ${k.zeit} Min.*\n\n`;
+  md += `---\n\n## Karte ${k.nr}: ${k.titel}\n\n*Folie ${label(k)} · ${k.zeit !== '–' ? `ca. ${k.zeit} Min.` : 'nach dem Vortrag'}${k.bis ? ` · Zwischenzeit: **${k.bis}**` : ''}*\n\n`;
   for (const f of k.folien) {
     md += `**${f.zusatz ? 'Zusatz zu Folie' : 'Folie'} ${f.nr}**\n\n`;
     for (const p of f.punkte) {
@@ -51,7 +59,7 @@ karten.forEach((k, i) => {
     }
     body += '</ul></div>';
   }
-  mk += `\n<div class="top${k.optional ? ' opt' : ''}"><span class="nr">${k.nr}<small>/${karten.length}</small></span><span class="titel">${esc(k.titel)}</span><span class="meta">Folie ${label(k)}${k.zeit !== '–' ? ` · ⏱ ${k.zeit}` : ''}</span></div>\n${body}\n`;
+  mk += `\n<div class="top${k.optional ? ' opt' : ''}"><span class="nr">${k.nr}<small>/${karten.length}</small></span><span class="titel">${esc(k.titel)}</span><span class="meta">Folie ${label(k)}${k.zeit !== '–' ? ` · ⏱ ${k.zeit}` : ''}${k.bis ? ` · <b>bis ${k.bis}</b>` : ''}</span></div>\n${body}\n`;
 });
 fs.writeFileSync(path.join(here, 'marp/karteikarten-stichpunkte.md'), mk);
 
@@ -64,7 +72,9 @@ for (const k of karten) for (const f of k.folien) {
     if (Array.isArray(p)) { lines.push('• ' + plain(p[0])); for (const s of p[1]) lines.push('   – ' + plain(s)); }
     else lines.push('• ' + plain(p));
   }
-  notes[f.nr] = `Karte ${k.nr} · ${k.titel} · ca. ${k.zeit} min\n` + lines.join('\n');
+  notes[f.nr] = `Karte ${k.nr} · ${k.titel} · ca. ${k.zeit} min · Zwischenzeit ${k.bis}\n` + lines.join('\n');
 }
 fs.writeFileSync(path.join(jsonDir, 'notizen-stichpunkte.json'), JSON.stringify(notes, null, 2));
-console.log('Karten:', karten.length, '· Folien mit Notizen:', Object.keys(notes).length);
+const bulletWords = karten.filter((k) => !k.optional).flatMap((k) => k.folien.flatMap((f) => f.punkte.flat(2)))
+  .map((s) => plain(s).replace(/\[[^\]]+\]/g, '').split(/\s+/).filter(Boolean).length).reduce((a, b) => a + b, 0);
+console.log('Karten:', karten.length, '· Folien mit Notizen:', Object.keys(notes).length, '· Gesamtzeit:', gesamt, '· Stichpunkt-Wörter:', bulletWords);
