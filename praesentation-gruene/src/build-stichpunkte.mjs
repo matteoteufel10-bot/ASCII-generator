@@ -25,11 +25,11 @@ for (const k of karten) if (!k.optional) { acc += sec(k.zeit); k.bis = fmt(acc);
 const gesamt = fmt(acc);
 
 // ---------- 1) Markdown ----------
-let md = `# ${titelDoc}\n\nGemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Grüne.pptx“ (18 Folien)\n\n`;
+let md = `# ${titelDoc}\n\nGemeinschaftskunde 9 · Referat am 01.12.2026 · passend zur verbesserten „Präsentation Grüne“ (18 Folien, PDF-Version)\n\n`;
 md += `> **Dauer: genau ${gesamt} Minuten** (Summe der Karten 1–12). Die Spalte „Zwischenzeit“ zeigt, wo ihr nach jeder Karte sein solltet – beim Üben die Stoppuhr mitlaufen lassen.\n>\n`;
-md += `> **So benutzt ihr die Stichpunkte:** Sie sind fast ganze Sätze – so wisst ihr genau, was ihr sagen wollt. Beim Vortrag trotzdem möglichst frei sprechen und nur auf die **fetten** Zahlen und Schlagworte schauen. *[Kursives in eckigen Klammern]* = Regieanweisung. Die Zeiten passen zu ruhigem Sprechtempo (ca. 1.020 Wörter in 8 Minuten).\n>\n`;
-md += `> **✂ = kann weg**, wenn ihr beim Üben über der Zeitmarke liegt (zusammen ca. 20 Sekunden).\n>\n`;
-md += `> **Optional:** Karte 13 (Skandale) ist eine Tausch-Karte – wenn ihr sie benutzt, lasst dafür alle ✂-Punkte weg, dann bleibt es bei ${gesamt}. Karte 14 ist für Rückfragen nach dem Vortrag.\n\n`;
+md += `> **So benutzt ihr die Stichpunkte:** Sie sind fast ganze Sätze – so wisst ihr genau, was ihr sagen wollt. Beim Vortrag trotzdem möglichst frei sprechen und nur auf die **fetten** Zahlen und Schlagworte schauen. *[Kursives in eckigen Klammern]* = Regieanweisung. Die Zeiten passen zu ruhigem Sprechtempo (ca. 1.025 Wörter in 8 Minuten).\n>\n`;
+md += `> **✂ = kann weg**, wenn ihr beim Üben über der Zeitmarke liegt (zusammen ca. 15 Sekunden).\n>\n`;
+md += `> **Optional:** Karte 13 hilft bei Rückfragen nach dem Vortrag (zählt nicht zu den ${gesamt} Minuten).\n\n`;
 md += `| Karte | Folie | Thema | Zeit | Zwischenzeit |\n|---|---|---|---|---|\n`;
 for (const k of karten) md += `| ${k.nr} | ${label(k)} | ${k.titel}${k.optional ? ' *(optional)*' : ''} | ${k.zeit} | ${k.bis ? `**${k.bis}**` : '–'} |\n`;
 md += `| | | **Gesamt** | **${gesamt}** | |\n\n`;

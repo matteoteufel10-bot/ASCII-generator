@@ -1,31 +1,30 @@
 # Bündnis 90/Die Grünen – Sprechtext in ausführlichen Stichpunkten (8 Minuten)
 
-Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Grüne.pptx“ (18 Folien)
+Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zur verbesserten „Präsentation Grüne“ (18 Folien, PDF-Version)
 
 > **Dauer: genau 8:00 Minuten** (Summe der Karten 1–12). Die Spalte „Zwischenzeit“ zeigt, wo ihr nach jeder Karte sein solltet – beim Üben die Stoppuhr mitlaufen lassen.
 >
-> **So benutzt ihr die Stichpunkte:** Sie sind fast ganze Sätze – so wisst ihr genau, was ihr sagen wollt. Beim Vortrag trotzdem möglichst frei sprechen und nur auf die **fetten** Zahlen und Schlagworte schauen. *[Kursives in eckigen Klammern]* = Regieanweisung. Die Zeiten passen zu ruhigem Sprechtempo (ca. 1.020 Wörter in 8 Minuten).
+> **So benutzt ihr die Stichpunkte:** Sie sind fast ganze Sätze – so wisst ihr genau, was ihr sagen wollt. Beim Vortrag trotzdem möglichst frei sprechen und nur auf die **fetten** Zahlen und Schlagworte schauen. *[Kursives in eckigen Klammern]* = Regieanweisung. Die Zeiten passen zu ruhigem Sprechtempo (ca. 1.025 Wörter in 8 Minuten).
 >
-> **✂ = kann weg**, wenn ihr beim Üben über der Zeitmarke liegt (zusammen ca. 20 Sekunden).
+> **✂ = kann weg**, wenn ihr beim Üben über der Zeitmarke liegt (zusammen ca. 15 Sekunden).
 >
-> **Optional:** Karte 13 (Skandale) ist eine Tausch-Karte – wenn ihr sie benutzt, lasst dafür alle ✂-Punkte weg, dann bleibt es bei 8:00. Karte 14 ist für Rückfragen nach dem Vortrag.
+> **Optional:** Karte 13 hilft bei Rückfragen nach dem Vortrag (zählt nicht zu den 8:00 Minuten).
 
 | Karte | Folie | Thema | Zeit | Zwischenzeit |
 |---|---|---|---|---|
 | 1 | 1–2 | Begrüßung | 0:20 | **0:20** |
-| 2 | 3 | Von Protest zu Partei | 0:55 | **1:15** |
-| 3 | 4 | Zeitstrahl | 0:55 | **2:10** |
-| 4 | 5 | Vereinigung Grüne & Bündnis 90 | 0:35 | **2:45** |
-| 5 | 6–7 | Womit die Grünen werben | 0:30 | **3:15** |
-| 6 | 8 | Problem → grüne Lösung | 0:55 | **4:10** |
-| 7 | 9 | Größter Erfolg | 0:35 | **4:45** |
-| 8 | 10–11 | Eine Partei, die anders sein wollte | 0:50 | **5:35** |
-| 9 | 12–13 | Die Wählerschaft | 0:45 | **6:20** |
-| 10 | 14 | Junge Wähler | 0:35 | **6:55** |
-| 11 | 15 | Wahlergebnisse im Lauf der Jahre | 0:25 | **7:20** |
-| 12 | 16–18 | Fazit & Dank | 0:40 | **8:00** |
-| 13 | 11 | Skandale (Tausch-Karte) *(optional)* | 0:20 | – |
-| 14 | 17 | Mögliche Fragen (nach dem Vortrag) *(optional)* | – | – |
+| 2 | 3 | Von Protest zu Partei | 0:50 | **1:10** |
+| 3 | 4 | Zeitstrahl | 0:55 | **2:05** |
+| 4 | 5 | Vereinigung Grüne & Bündnis 90 | 0:35 | **2:40** |
+| 5 | 6–7 | Womit die Grünen werben | 0:30 | **3:10** |
+| 6 | 8 | Problem → grüne Lösung | 0:55 | **4:05** |
+| 7 | 9 | Größter Erfolg | 0:35 | **4:40** |
+| 8 | 10–11 | Eine Partei, die anders sein wollte | 1:00 | **5:40** |
+| 9 | 12–13 | Die Wählerschaft | 0:45 | **6:25** |
+| 10 | 14 | Junge Wähler | 0:35 | **7:00** |
+| 11 | 15 | Wahlergebnisse im Lauf der Jahre | 0:25 | **7:25** |
+| 12 | 16–18 | Fazit & Dank | 0:35 | **8:00** |
+| 13 | 17 | Mögliche Fragen (nach dem Vortrag) *(optional)* | – | – |
 | | | **Gesamt** | **8:00** | |
 
 ---
@@ -48,7 +47,7 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ## Karte 2: Von Protest zu Partei
 
-*Folie 3 · ca. 0:55 Min. · Zwischenzeit: **1:15***
+*Folie 3 · ca. 0:50 Min. · Zwischenzeit: **1:10***
 
 **Folie 3**
 
@@ -56,25 +55,24 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 - *[auf die vier Kästen zeigen]* Vier Protestbewegungen kamen zusammen:
   - **Anti-Atomkraft:** 1975 besetzten Bürger in **Wyhl am Kaiserstuhl** – also hier in BW – den Bauplatz eines Atomkraftwerks. Mit Erfolg: Es wurde nie gebaut
   - **Umwelt:** Luft und Flüsse waren stark verschmutzt, man sprach vom **Waldsterben**
-  - **Frieden:** Viele hatten Angst vor einem Atomkrieg und protestierten gegen neue Atomraketen in Europa
+  - **Frieden:** Angst vor einem Atomkrieg – Proteste gegen neue Atomraketen in Europa
   - **Frauen:** Sie forderten Gleichberechtigung und Selbstbestimmung
 - **Das Problem:** CDU/CSU, SPD und FDP nahmen diese Themen kaum ernst
 - **Die Lösung:** eine eigene Partei – gegründet am **13. Januar 1980 in Karlsruhe**
-- ✂ Ihre vier Grundwerte: **ökologisch, sozial, basisdemokratisch und gewaltfrei**
 - *[aufs Foto zeigen]* So sahen die Grünen in ihren Anfangsjahren aus – ganz bewusst anders als die anderen Parteien
 
 ---
 
 ## Karte 3: Zeitstrahl
 
-*Folie 4 · ca. 0:55 Min. · Zwischenzeit: **2:10***
+*Folie 4 · ca. 0:55 Min. · Zwischenzeit: **2:05***
 
 **Folie 4**
 
 - „Danach ging es ziemlich schnell:“
 - **1983:** Die Grünen zogen mit **5,6 %** in den Bundestag ein
 - **1985:** **Joschka Fischer** wurde in Hessen der erste grüne Minister – und kam in **Turnschuhen** zur Vereidigung
-- **1990:** Im Jahr der Wiedervereinigung flogen die West-Grünen aus dem Bundestag. ✂ Ihr Wahlspruch: „Alle reden von Deutschland. Wir reden vom Wetter.“
+- **1990:** Im Jahr der Wiedervereinigung flogen die West-Grünen aus dem Bundestag
 - **1993:** Zusammenschluss mit **Bündnis 90** aus dem Osten
 - **1998–2005:** Zusammen mit der SPD regierten die Grünen zum ersten Mal im Bund, Fischer wurde Außenminister
 - **2011:** Kurz nach der Atomkatastrophe von Fukushima wurde **Winfried Kretschmann** in BW der erste grüne Ministerpräsident
@@ -86,7 +84,7 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ## Karte 4: Vereinigung Grüne & Bündnis 90
 
-*Folie 5 · ca. 0:35 Min. · Zwischenzeit: **2:45***
+*Folie 5 · ca. 0:35 Min. · Zwischenzeit: **2:40***
 
 **Folie 5**
 
@@ -100,7 +98,7 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ## Karte 5: Womit die Grünen werben
 
-*Folie 6–7 · ca. 0:30 Min. · Zwischenzeit: **3:15***
+*Folie 6–7 · ca. 0:30 Min. · Zwischenzeit: **3:10***
 
 **Folie 6**
 
@@ -118,11 +116,11 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ## Karte 6: Problem → grüne Lösung
 
-*Folie 8 · ca. 0:55 Min. · Zwischenzeit: **4:10***
+*Folie 8 · ca. 0:55 Min. · Zwischenzeit: **4:05***
 
 **Folie 8**
 
-- „Was heißt das konkret? Hier seht ihr die wichtigsten Pläne aus dem Wahlprogramm 2025.“
+- „Was heißt das konkret?“ – die wichtigsten Pläne aus dem Wahlprogramm 2025
 - **Klimakrise:** Bis **2030** raus aus der Kohle, viel mehr Wind- und Solarenergie, Deutschland bis **2045 klimaneutral** – zurück zur Atomkraft wollen sie nicht
 - **Geldsorgen:** **Klimageld** – die Einnahmen aus dem CO₂-Preis auf Benzin und Heizöl gehen an alle zurück, damit Klimaschutz nicht unsozial wird. Dazu **Mindestlohn 15 €**
 - **Teure Mobilität:** Das Deutschlandticket soll wieder **49 €** kosten – heute sind es 63 €
@@ -134,7 +132,7 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ## Karte 7: Größter Erfolg
 
-*Folie 9 · ca. 0:35 Min. · Zwischenzeit: **4:45***
+*Folie 9 · ca. 0:35 Min. · Zwischenzeit: **4:40***
 
 **Folie 9**
 
@@ -147,26 +145,30 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ## Karte 8: Eine Partei, die anders sein wollte
 
-*Folie 10–11 · ca. 0:50 Min. · Zwischenzeit: **5:35***
+*Folie 10–11 · ca. 1:00 Min. · Zwischenzeit: **5:40***
 
 **Folie 10**
 
-- Überleitung: „Teil 3: Was macht die Grünen anders als andere Parteien?“
+- Überleitung: „Teil 3: Was ist anders bei den Grünen – und was lief schief?“
 
 **Folie 11**
 
 - **Doppelspitze:** Es gibt immer zwei Vorsitzende, mindestens eine davon eine Frau – zurzeit **Franziska Brantner und Felix Banaszak**
 - **Frauenquote:** Seit 1986 geht mindestens **die Hälfte** aller Listenplätze und Ämter an Frauen
 - **Basisdemokratie:** Die Mitglieder sollen bei wichtigen Fragen mitentscheiden
-- **Macht begrenzen:** In den 1980ern gab es eine **Rotation** – Abgeordnete räumten zur Halbzeit ihren Platz, damit niemand zu mächtig wird
-- ✂ **Anders auftreten:** Turnschuhe, Strickzeug und Sonnenblumen im Bundestag – bewusste Provokation
+- **Macht begrenzen:** Parteiamt und Abgeordnetenmandat waren lange getrennt; in den 1980ern gab es sogar eine **Rotation** – Abgeordnete räumten zur Halbzeit ihren Platz
+- ✂ **Anders auftreten:** Turnschuhe, Strickzeug und Sonnenblumen im Bundestag
 - **Großer Wandel:** Die Partei kommt aus der Friedensbewegung – heute ist sie wegen Russlands Angriffskrieg **für Waffenlieferungen an die Ukraine**
+- **Und was lief schief?** Drei Beispiele:
+  - **1980er:** Einzelne Gruppen forderten Straffreiheit für sexuelle Handlungen mit Kindern → 2013 aufgearbeitet, Entschuldigung
+  - **1999:** Zustimmung zum Kosovo-Krieg – Farbbeutel gegen Fischer
+  - **2023:** Streit ums Heizungsgesetz
 
 ---
 
 ## Karte 9: Die Wählerschaft
 
-*Folie 12–13 · ca. 0:45 Min. · Zwischenzeit: **6:20***
+*Folie 12–13 · ca. 0:45 Min. · Zwischenzeit: **6:25***
 
 **Folie 12**
 
@@ -177,27 +179,27 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 - Der typische Grünen-Wähler hat **Abitur oder ein Studium**, wohnt in **Groß- oder Unistädten** wie Freiburg oder Tübingen, ist eher **weiblich** und verdient eher **gut** – oft im öffentlichen Dienst
 - *[rechte Box zeigen]* Beim Beruf ist der Unterschied riesig: 2025 wählten **ca. 19 % der Beamten** grün, aber nur **ca. 5 % der Arbeiter**
 - **Schwach** sind die Grünen auf dem Land, im Osten und bei über 70-Jährigen
-- **Für wen machen sie Politik?** Vor allem für **kommende Generationen**, weil es beim Klimaschutz um die Zukunft geht – mit Klimageld und Mietpreisbremse aber auch für Familien und Mieter
+- **Für wen machen sie Politik?** Vor allem für **kommende Generationen**, weil es beim Klimaschutz um die Zukunft geht – aber auch für Familien und Mieter
 
 ---
 
 ## Karte 10: Junge Wähler
 
-*Folie 14 · ca. 0:35 Min. · Zwischenzeit: **6:55***
+*Folie 14 · ca. 0:35 Min. · Zwischenzeit: **7:00***
 
 **Folie 14**
 
 - Spannend ist die Entwicklung bei den **Jungen**:
 - **2021:** **23 %** der 18- bis 24-Jährigen wählten grün → bei den Jungen die stärkste Partei
 - **2025:** nur noch **10 %** → viele junge Frauen wählten die Linke, viele junge Männer die AfD
-- **BW 2026:** ganz anders – **28 %** der unter 30-Jährigen → wieder **Platz 1**, vor AfD und CDU
+- **BW 2026:** ganz anders – **28 %** der unter 30-Jährigen → wieder **Platz 1**, vor AfD (20 %) und CDU (17 %)
 - *[Balken zeigen]* Auch hier wählten mehr **Frauen (34 %)** als **Männer (29 %)** grün
 
 ---
 
 ## Karte 11: Wahlergebnisse im Lauf der Jahre
 
-*Folie 15 · ca. 0:25 Min. · Zwischenzeit: **7:20***
+*Folie 15 · ca. 0:25 Min. · Zwischenzeit: **7:25***
 
 **Folie 15**
 
@@ -211,13 +213,13 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ## Karte 12: Fazit & Dank
 
-*Folie 16–18 · ca. 0:40 Min. · Zwischenzeit: **8:00***
+*Folie 16–18 · ca. 0:35 Min. · Zwischenzeit: **8:00***
 
 **Folie 16**
 
 - „Unser Fazit in vier Punkten:“
 - **1.** Aus Protestbewegungen entstanden – heute eine **Regierungspartei**, z. B. hier in BW
-- **2.** Kernthema bleibt der **Klimaschutz** – verbunden mit sozialen Fragen wie Klimageld und Mindestlohn
+- **2.** Kernthema bleibt der **Klimaschutz** – verbunden mit sozialen Fragen
 - **3.** Ihre Wähler haben meist einen **höheren Bildungsabschluss** und ein **gutes Einkommen**; bei den Jungen schwanken sie stark
 - **4.** Der größte Wandel: von der **Friedensbewegung** zur **militärischen Unterstützung** der Ukraine
 - ✂ Ausblick: Schon diese Woche, vom **4. bis 6. Dezember**, ist ihr Parteitag in Berlin
@@ -232,20 +234,7 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 
 ---
 
-## Karte 13: Skandale (Tausch-Karte)
-
-*Folie 11 · ca. 0:20 Min.*
-
-**Zusatz zu Folie 11**
-
-- *[Nur einsetzen, wenn ihr Skandale doch ansprecht. Damit es bei 8 Minuten bleibt, dafür alle ✂-Punkte weglassen.]*
-- **1980er:** Einzelne Gruppen forderten Straffreiheit für sexuelle Handlungen mit Kindern → 2013 aufgearbeitet, Entschuldigung
-- **1999:** Zustimmung zum Kosovo-Einsatz → Farbbeutel gegen Fischer
-- **2023:** Streit ums Heizungsgesetz; Staatssekretär Graichen muss gehen (Trauzeugen-Affäre)
-
----
-
-## Karte 14: Mögliche Fragen (nach dem Vortrag)
+## Karte 13: Mögliche Fragen (nach dem Vortrag)
 
 *Folie 17 · nach dem Vortrag*
 
@@ -255,4 +244,5 @@ Gemeinschaftskunde 9 · Referat am 01.12.2026 · passend zu „Präsentation Gr�
 - **Warum heute für Waffenlieferungen?** → wegen Russlands Angriffskrieg gegen die Ukraine (seit 2022)
 - **Wer führt die Partei?** → Brantner & Banaszak; in BW regiert Cem Özdemir
 - **Wie viele Mitglieder?** → über 180.000 (Rekord Ende 2025)
+- **Weitere Skandale?** → 2013 „Veggie Day“ (Image „Verbotspartei“) · 2023 Graichen-Affäre (Trauzeuge sollte Chef der Energie-Agentur werden)
 

@@ -1,5 +1,5 @@
 // Sprechtext in ausführlichen Stichpunkten – passend zu „Präsentation Grüne.pptx“ (18 Folien).
-// Zeitbudget: Hauptteil 8:00 Minuten (≈ 1.020 Wörter ≈ 128 Wörter/Minute, ruhiges Tempo). Optionale Karten zählen nicht mit.
+// Zeitbudget: Hauptteil 8:00 Minuten (≈ 1029 Wörter ≈ 129 Wörter/Minute, ruhiges Tempo). Optionale Karten zählen nicht mit.
 // Ein Punkt ist entweder ein Text oder [Text, [Unterpunkte]].
 // [Eckige Klammern] = Regieanweisung · „✂ “ am Anfang = kann bei Zeitnot weg.
 
@@ -18,19 +18,18 @@ export const karten = [
     ],
   },
   {
-    nr: 2, titel: 'Von Protest zu Partei', zeit: '0:55',
+    nr: 2, titel: 'Von Protest zu Partei', zeit: '0:50',
     folien: [
       { nr: 3, punkte: [
         'In den **1970er-Jahren** gingen in Westdeutschland immer mehr Menschen auf die Straße',
         ['[auf die vier Kästen zeigen] Vier Protestbewegungen kamen zusammen:', [
           '**Anti-Atomkraft:** 1975 besetzten Bürger in **Wyhl am Kaiserstuhl** – also hier in BW – den Bauplatz eines Atomkraftwerks. Mit Erfolg: Es wurde nie gebaut',
           '**Umwelt:** Luft und Flüsse waren stark verschmutzt, man sprach vom **Waldsterben**',
-          '**Frieden:** Viele hatten Angst vor einem Atomkrieg und protestierten gegen neue Atomraketen in Europa',
+          '**Frieden:** Angst vor einem Atomkrieg – Proteste gegen neue Atomraketen in Europa',
           '**Frauen:** Sie forderten Gleichberechtigung und Selbstbestimmung',
         ]],
         '**Das Problem:** CDU/CSU, SPD und FDP nahmen diese Themen kaum ernst',
         '**Die Lösung:** eine eigene Partei – gegründet am **13. Januar 1980 in Karlsruhe**',
-        '✂ Ihre vier Grundwerte: **ökologisch, sozial, basisdemokratisch und gewaltfrei**',
         '[aufs Foto zeigen] So sahen die Grünen in ihren Anfangsjahren aus – ganz bewusst anders als die anderen Parteien',
       ] },
     ],
@@ -42,7 +41,7 @@ export const karten = [
         '„Danach ging es ziemlich schnell:“',
         '**1983:** Die Grünen zogen mit **5,6 %** in den Bundestag ein',
         '**1985:** **Joschka Fischer** wurde in Hessen der erste grüne Minister – und kam in **Turnschuhen** zur Vereidigung',
-        '**1990:** Im Jahr der Wiedervereinigung flogen die West-Grünen aus dem Bundestag. ✂ Ihr Wahlspruch: „Alle reden von Deutschland. Wir reden vom Wetter.“',
+        '**1990:** Im Jahr der Wiedervereinigung flogen die West-Grünen aus dem Bundestag',
         '**1993:** Zusammenschluss mit **Bündnis 90** aus dem Osten',
         '**1998–2005:** Zusammen mit der SPD regierten die Grünen zum ersten Mal im Bund, Fischer wurde Außenminister',
         '**2011:** Kurz nach der Atomkatastrophe von Fukushima wurde **Winfried Kretschmann** in BW der erste grüne Ministerpräsident',
@@ -82,7 +81,7 @@ export const karten = [
     nr: 6, titel: 'Problem → grüne Lösung', zeit: '0:55',
     folien: [
       { nr: 8, punkte: [
-        '„Was heißt das konkret? Hier seht ihr die wichtigsten Pläne aus dem Wahlprogramm 2025.“',
+        '„Was heißt das konkret?“ – die wichtigsten Pläne aus dem Wahlprogramm 2025',
         '**Klimakrise:** Bis **2030** raus aus der Kohle, viel mehr Wind- und Solarenergie, Deutschland bis **2045 klimaneutral** – zurück zur Atomkraft wollen sie nicht',
         '**Geldsorgen:** **Klimageld** – die Einnahmen aus dem CO₂-Preis auf Benzin und Heizöl gehen an alle zurück, damit Klimaschutz nicht unsozial wird. Dazu **Mindestlohn 15 €**',
         '**Teure Mobilität:** Das Deutschlandticket soll wieder **49 €** kosten – heute sind es 63 €',
@@ -104,16 +103,21 @@ export const karten = [
     ],
   },
   {
-    nr: 8, titel: 'Eine Partei, die anders sein wollte', zeit: '0:50',
+    nr: 8, titel: 'Eine Partei, die anders sein wollte', zeit: '1:00',
     folien: [
-      { nr: 10, punkte: ['Überleitung: „Teil 3: Was macht die Grünen anders als andere Parteien?“'] },
+      { nr: 10, punkte: ['Überleitung: „Teil 3: Was ist anders bei den Grünen – und was lief schief?“'] },
       { nr: 11, punkte: [
         '**Doppelspitze:** Es gibt immer zwei Vorsitzende, mindestens eine davon eine Frau – zurzeit **Franziska Brantner und Felix Banaszak**',
         '**Frauenquote:** Seit 1986 geht mindestens **die Hälfte** aller Listenplätze und Ämter an Frauen',
         '**Basisdemokratie:** Die Mitglieder sollen bei wichtigen Fragen mitentscheiden',
-        '**Macht begrenzen:** In den 1980ern gab es eine **Rotation** – Abgeordnete räumten zur Halbzeit ihren Platz, damit niemand zu mächtig wird',
-        '✂ **Anders auftreten:** Turnschuhe, Strickzeug und Sonnenblumen im Bundestag – bewusste Provokation',
+        '**Macht begrenzen:** Parteiamt und Abgeordnetenmandat waren lange getrennt; in den 1980ern gab es sogar eine **Rotation** – Abgeordnete räumten zur Halbzeit ihren Platz',
+        '✂ **Anders auftreten:** Turnschuhe, Strickzeug und Sonnenblumen im Bundestag',
         '**Großer Wandel:** Die Partei kommt aus der Friedensbewegung – heute ist sie wegen Russlands Angriffskrieg **für Waffenlieferungen an die Ukraine**',
+        ['**Und was lief schief?** Drei Beispiele:', [
+          '**1980er:** Einzelne Gruppen forderten Straffreiheit für sexuelle Handlungen mit Kindern → 2013 aufgearbeitet, Entschuldigung',
+          '**1999:** Zustimmung zum Kosovo-Krieg – Farbbeutel gegen Fischer',
+          '**2023:** Streit ums Heizungsgesetz',
+        ]],
       ] },
     ],
   },
@@ -125,7 +129,7 @@ export const karten = [
         'Der typische Grünen-Wähler hat **Abitur oder ein Studium**, wohnt in **Groß- oder Unistädten** wie Freiburg oder Tübingen, ist eher **weiblich** und verdient eher **gut** – oft im öffentlichen Dienst',
         '[rechte Box zeigen] Beim Beruf ist der Unterschied riesig: 2025 wählten **ca. 19 % der Beamten** grün, aber nur **ca. 5 % der Arbeiter**',
         '**Schwach** sind die Grünen auf dem Land, im Osten und bei über 70-Jährigen',
-        '**Für wen machen sie Politik?** Vor allem für **kommende Generationen**, weil es beim Klimaschutz um die Zukunft geht – mit Klimageld und Mietpreisbremse aber auch für Familien und Mieter',
+        '**Für wen machen sie Politik?** Vor allem für **kommende Generationen**, weil es beim Klimaschutz um die Zukunft geht – aber auch für Familien und Mieter',
       ] },
     ],
   },
@@ -136,7 +140,7 @@ export const karten = [
         'Spannend ist die Entwicklung bei den **Jungen**:',
         '**2021:** **23 %** der 18- bis 24-Jährigen wählten grün → bei den Jungen die stärkste Partei',
         '**2025:** nur noch **10 %** → viele junge Frauen wählten die Linke, viele junge Männer die AfD',
-        '**BW 2026:** ganz anders – **28 %** der unter 30-Jährigen → wieder **Platz 1**, vor AfD und CDU',
+        '**BW 2026:** ganz anders – **28 %** der unter 30-Jährigen → wieder **Platz 1**, vor AfD (20 %) und CDU (17 %)',
         '[Balken zeigen] Auch hier wählten mehr **Frauen (34 %)** als **Männer (29 %)** grün',
       ] },
     ],
@@ -154,12 +158,12 @@ export const karten = [
     ],
   },
   {
-    nr: 12, titel: 'Fazit & Dank', zeit: '0:40',
+    nr: 12, titel: 'Fazit & Dank', zeit: '0:35',
     folien: [
       { nr: 16, punkte: [
         '„Unser Fazit in vier Punkten:“',
         '**1.** Aus Protestbewegungen entstanden – heute eine **Regierungspartei**, z. B. hier in BW',
-        '**2.** Kernthema bleibt der **Klimaschutz** – verbunden mit sozialen Fragen wie Klimageld und Mindestlohn',
+        '**2.** Kernthema bleibt der **Klimaschutz** – verbunden mit sozialen Fragen',
         '**3.** Ihre Wähler haben meist einen **höheren Bildungsabschluss** und ein **gutes Einkommen**; bei den Jungen schwanken sie stark',
         '**4.** Der größte Wandel: von der **Friedensbewegung** zur **militärischen Unterstützung** der Ukraine',
         '✂ Ausblick: Schon diese Woche, vom **4. bis 6. Dezember**, ist ihr Parteitag in Berlin',
@@ -169,24 +173,14 @@ export const karten = [
     ],
   },
   {
-    nr: 13, titel: 'Skandale (Tausch-Karte)', zeit: '0:20', optional: true,
-    folien: [
-      { nr: 11, zusatz: true, punkte: [
-        '[Nur einsetzen, wenn ihr Skandale doch ansprecht. Damit es bei 8 Minuten bleibt, dafür alle ✂-Punkte weglassen.]',
-        '**1980er:** Einzelne Gruppen forderten Straffreiheit für sexuelle Handlungen mit Kindern → 2013 aufgearbeitet, Entschuldigung',
-        '**1999:** Zustimmung zum Kosovo-Einsatz → Farbbeutel gegen Fischer',
-        '**2023:** Streit ums Heizungsgesetz; Staatssekretär Graichen muss gehen (Trauzeugen-Affäre)',
-      ] },
-    ],
-  },
-  {
-    nr: 14, titel: 'Mögliche Fragen (nach dem Vortrag)', zeit: '–', optional: true,
+    nr: 13, titel: 'Mögliche Fragen (nach dem Vortrag)', zeit: '–', optional: true,
     folien: [
       { nr: 17, zusatz: true, punkte: [
         '**Warum 2025 verloren?** → Streit in der Ampel, Ärger ums Heizungsgesetz, viele Junge zur Linken',
         '**Warum heute für Waffenlieferungen?** → wegen Russlands Angriffskrieg gegen die Ukraine (seit 2022)',
         '**Wer führt die Partei?** → Brantner & Banaszak; in BW regiert Cem Özdemir',
         '**Wie viele Mitglieder?** → über 180.000 (Rekord Ende 2025)',
+        '**Weitere Skandale?** → 2013 „Veggie Day“ (Image „Verbotspartei“) · 2023 Graichen-Affäre (Trauzeuge sollte Chef der Energie-Agentur werden)',
       ] },
     ],
   },
